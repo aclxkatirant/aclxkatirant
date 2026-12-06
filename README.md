@@ -3,9 +3,6 @@
 <!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=katirant&fontSize=80&fontColor=58a6ff&fontAlignY=35&desc=Anticheat%20Specialist%20%7C%20Full-Stack%20Developer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" />
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=%F0%9F%94%92+Building+secure+systems+since+age+6;%F0%9F%9B%A1%EF%B8%8F+FiveM+Anticheat+%7C+Infrastructure+%7C+AI+Tools;%F0%9F%92%BB+Turning+ideas+into+production-ready+code" alt="Typing SVG" /></a>
-
 <br/>
 
 <!-- Badges -->
