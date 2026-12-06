@@ -30,7 +30,7 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=aclxkatirant&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1f6feb&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=6e7681" width="420" />
 
-<br/>
+### Contact
 
 [![Discord](https://img.shields.io/badge/@katirant-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com)
 [![Website](https://img.shields.io/badge/katirant.live-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://katirant.live)
