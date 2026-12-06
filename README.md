@@ -3,8 +3,6 @@
 <!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=katirant&fontSize=80&fontColor=58a6ff&fontAlignY=35&desc=Anticheat%20Specialist%20%7C%20Full-Stack%20Developer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" />
 
-<br/>
-
 <!-- Badges -->
 [![GitHub Pro](https://img.shields.io/badge/GitHub-Pro-58a6ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aclxkatirant)
 [![Dev Program](https://img.shields.io/badge/GitHub-Developer%20Program-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aclxkatirant)
@@ -13,25 +11,6 @@
 </div>
 
 ---
-
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=aclxkatirant&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff" width="420" />
-
-## `> whoami` 
-
-```yaml
-name: katirant
-title: Anticheat Specialist & Full-Stack Developer
-origin: Started coding at age 6
-journey: FiveM Anticheat Dev -> Full-Stack Engineer
-org: Kateshi Development
-motto: "If it can be exploited, it can be secured."
-```
-
-<br clear="right"/>
-
----
-
-## `> cat tech_stack.yml`
 
 <div align="center">
 
@@ -61,7 +40,7 @@ motto: "If it can be exploited, it can be secured."
 
 ---
 
-## `> ls projects/`
+## Projects
 
 <div align="center">
 
@@ -87,7 +66,7 @@ motto: "If it can be exploited, it can be secured."
 
 ---
 
-## `> neofetch`
+## Stats
 
 <div align="center">
 
@@ -99,15 +78,15 @@ motto: "If it can be exploited, it can be secured."
 
 ---
 
-## `> cat contact.yml`
+## Contact
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-@katirant-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
-[![Website](https://img.shields.io/badge/katirant.live-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://katirant.live)
-[![Kateshi](https://img.shields.io/badge/kateshi.net-161b22?style=for-the-badge&logo=safari&logoColor=white)](https://kateshi.net)
-[![Email](https://img.shields.io/badge/info@katirant.live-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@katirant.live)
-[![Organization](https://img.shields.io/badge/Kateshi--Development-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kateshi-Development)
+[![Discord](https://img.shields.io/badge/@katirant-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com)
+[![Website](https://img.shields.io/badge/katirant.live-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://katirant.live)
+[![Kateshi](https://img.shields.io/badge/kateshi.net-161b22?style=flat-square&logo=safari&logoColor=white)](https://kateshi.net)
+[![Email](https://img.shields.io/badge/info@katirant.live-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:info@katirant.live)
+[![Org](https://img.shields.io/badge/Kateshi--Development-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kateshi-Development)
 
 </div>
 
