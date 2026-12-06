@@ -1,18 +1,12 @@
 <div align="center">
 
-<!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=katirant&fontSize=80&fontColor=58a6ff&fontAlignY=35&desc=Anticheat%20Specialist%20%7C%20Full-Stack%20Developer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" />
 
-<!-- Badges -->
 [![GitHub Pro](https://img.shields.io/badge/GitHub-Pro-58a6ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aclxkatirant)
 [![Dev Program](https://img.shields.io/badge/GitHub-Developer%20Program-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aclxkatirant)
 [![Sponsor](https://img.shields.io/badge/Public-Sponsor-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/aclxkatirant)
 
-</div>
-
----
-
-<div align="center">
+<br/>
 
 ### Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -36,51 +30,11 @@
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
-</div>
-
----
-
-## Projects
-
-<div align="center">
-
-<a href="https://github.com/aclxkatirant/TronMonitor">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aclxkatirant&repo=TronMonitor&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
-</a>
-<a href="https://github.com/aclxkatirant/OptimizeIT">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aclxkatirant&repo=OptimizeIT&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
-</a>
-
-</div>
-
-<details>
-<summary><b>🔍 Project Details</b></summary>
 <br/>
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| **[TronMonitor](https://github.com/aclxkatirant/TronMonitor)** | Open-source infrastructure management platform. Multi-server monitoring, real-time metrics, uptime tracking, incident alerts, web terminal access — all in one panel. | `Next.js` `NestJS` `Go` `PostgreSQL` `Redis` |
-| **[OptimizeIT](https://github.com/aclxkatirant/OptimizeIT)** | AI-powered agent skill that analyzes apps, finds performance bottlenecks, and optimizes code. Analyze → Optimize → Test → Measure → Report. | `Python` `SKILL.md` `Claude Code` `Codex` |
-
-</details>
-
----
-
-## Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aclxkatirant&layout=donut-vertical&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" width="320" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=aclxkatirant&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1f6feb&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=6e7681" width="420" />
 
-</div>
-
----
-
-## Contact
-
-<div align="center">
+<br/>
 
 [![Discord](https://img.shields.io/badge/@katirant-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com)
 [![Website](https://img.shields.io/badge/katirant.live-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://katirant.live)
@@ -88,27 +42,20 @@
 [![Email](https://img.shields.io/badge/info@katirant.live-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:info@katirant.live)
 [![Org](https://img.shields.io/badge/Kateshi--Development-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kateshi-Development)
 
-</div>
+<br/>
 
----
-
-<div align="center">
-
-<!-- Snake Animation -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<br/><br/>
+<br/>
 
-<!-- Profile Views -->
 ![Profile Views](https://komarev.com/ghpvc/?username=aclxkatirant&color=1f6feb&style=for-the-badge&label=PROFILE+VIEWS)
 
 <br/>
 
-<!-- Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer" width="100%" />
 
 </div>
