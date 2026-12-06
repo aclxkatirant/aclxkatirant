@@ -6,7 +6,7 @@
 [![Dev Program](https://img.shields.io/badge/GitHub-Developer%20Program-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aclxkatirant)
 [![Sponsor](https://img.shields.io/badge/Public-Sponsor-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/aclxkatirant)
 
-<br/>
+---
 
 ### Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -30,7 +30,7 @@
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
-<br/>
+---
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=aclxkatirant&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1f6feb&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=6e7681" width="420" />
 
