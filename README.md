@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=katirant&fontSize=80&fontColor=58a6ff&fontAlignY=35&desc=Front-end%20Developer&descSize=18&descColor=8b949e&descAlignY=52&animation=fadeIn" width="100%" />
 
+---
+
 ### Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -35,14 +37,6 @@
 [![Kateshi](https://img.shields.io/badge/kateshi.net-161b22?style=flat-square&logo=safari&logoColor=white)](https://kateshi.net)
 [![Email](https://img.shields.io/badge/info@katirant.live-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:info@katirant.live)
 [![Org](https://img.shields.io/badge/Kateshi--Development-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kateshi-Development)
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
 
 <br/>
 
