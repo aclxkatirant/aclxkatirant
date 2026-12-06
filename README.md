@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=katirant&fontSize=80&fontColor=58a6ff&fontAlignY=35&desc=Anticheat%20Specialist%20%7C%20Full-Stack%20Developer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" width="100%" />
 
-[![GitHub Pro](https://img.shields.io/badge/GitHub-Pro-58a6ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aclxkatirant)
-[![Dev Program](https://img.shields.io/badge/GitHub-Developer%20Program-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aclxkatirant)
-[![Sponsor](https://img.shields.io/badge/Public-Sponsor-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/aclxkatirant)
-
 ---
 
 ### Languages
