@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=katirant&fontSize=80&fontColor=58a6ff&fontAlignY=35&desc=Front-end%20Developer&descSize=18&descColor=8b949e&descAlignY=52&animation=fadeIn" width="100%" />
 
----
-
 ### Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
